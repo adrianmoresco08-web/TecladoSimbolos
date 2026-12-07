@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://android.com"
+    package="com.meu.tecladosimbolos">
+
+    <application
+        android:label="Teclado Super Símbolos"
+        android:icon="@android:drawable/ic_dialog_dialer">
+
+        <service
+            android:name=".MeuTecladoService"
+            android:label="Teclado Super Símbolos"
+            android:permission="android.permission.BIND_INPUT_METHOD"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/method" />
+        </service>
+    </application>
+</manifest>
